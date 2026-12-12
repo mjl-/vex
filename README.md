@@ -47,10 +47,10 @@ You can easily (cross) compile if you have a recent Go toolchain installed
 (see "go version", it must be >= 1.19; otherwise, see https://go.dev/dl/ or
 https://go.dev/doc/manage-install and $HOME/go/bin):
 
-	GOBIN=$PWD CGO_ENABLED=0 go install github.com/mjl-/vex@latest
+	GOBIN=$PWD CGO_ENABLED=0 go install xmjl.nl/vex@latest
 
 Or you can download a binary built with the latest Go toolchain from
-https://beta.gobuilds.org/github.com/mjl-/vex, and symlink or rename it to
+https://beta.gobuilds.org/xmjl.nl/vex, and symlink or rename it to
 "vex".
 
 Verify you have a working binary:

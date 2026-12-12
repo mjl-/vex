@@ -1,4 +1,4 @@
-module github.com/mjl-/vex
+module xmjl.nl/vex
 
 go 1.26.0
 
