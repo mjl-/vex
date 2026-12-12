@@ -17,7 +17,7 @@ import (
 
 	_ "embed"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 )
 
 //go:embed vex.service

@@ -14,7 +14,7 @@ import (
 
 	_ "embed"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 //go:embed index.html

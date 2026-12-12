@@ -25,7 +25,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 // Errors is an error as returned in JSON format in HTTP failure responses.

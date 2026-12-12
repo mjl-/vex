@@ -11,15 +11,6 @@ github.com/golang/protobuf/ptypes/timestamp
 # github.com/matttproud/golang_protobuf_extensions v1.0.1
 ## explicit
 github.com/matttproud/golang_protobuf_extensions/pbutil
-# github.com/mjl-/bstore v0.0.10
-## explicit; go 1.23.0
-github.com/mjl-/bstore
-# github.com/mjl-/sconf v0.0.6
-## explicit; go 1.12
-github.com/mjl-/sconf
-# github.com/mjl-/xfmt v0.0.2
-## explicit; go 1.12
-github.com/mjl-/xfmt
 # github.com/prometheus/client_golang v1.14.0
 ## explicit; go 1.17
 github.com/prometheus/client_golang/prometheus
@@ -39,8 +30,8 @@ github.com/prometheus/common/model
 github.com/prometheus/procfs
 github.com/prometheus/procfs/internal/fs
 github.com/prometheus/procfs/internal/util
-# go.etcd.io/bbolt v1.3.12
-## explicit; go 1.23
+# go.etcd.io/bbolt v1.3.13
+## explicit; go 1.26.0
 go.etcd.io/bbolt
 # golang.org/x/sys v0.31.0
 ## explicit; go 1.23.0
@@ -76,3 +67,12 @@ google.golang.org/protobuf/runtime/protoiface
 google.golang.org/protobuf/runtime/protoimpl
 google.golang.org/protobuf/types/descriptorpb
 google.golang.org/protobuf/types/known/timestamppb
+# xmjl.nl/bstore v0.0.12
+## explicit; go 1.26.0
+xmjl.nl/bstore
+# xmjl.nl/sconf v0.0.9
+## explicit; go 1.12
+xmjl.nl/sconf
+# xmjl.nl/xfmt v0.0.3
+## explicit; go 1.12
+xmjl.nl/xfmt

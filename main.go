@@ -22,8 +22,8 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promauto"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/mjl-/bstore"
-	"github.com/mjl-/sconf"
+	"xmjl.nl/bstore"
+	"xmjl.nl/sconf"
 )
 
 var metricPanic = promauto.NewCounterVec(
